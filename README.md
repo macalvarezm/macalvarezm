@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Data Engineer | SQL | Python | Manufacturing Analytics
+Industrial Engineer (In Progress) | Data Analytics | SQL | Python
 
 ## 🎯 Learning
 SQL | Python | BigQuery | Power BI
