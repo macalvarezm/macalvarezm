@@ -1,20 +1,41 @@
-# Hola, soy Macarena Alvarez Martello 👋
+# Hola, soy Maca 👋
 
-Estudiante de Ingeniería Industrial interesada en el análisis de datos y Business Intelligence. Me gusta transformar datos en visualizaciones y conclusiones útiles para tomar decisiones.
+[ES](#es) · [EN](#en)
 
-## Herramientas
+## ES
 
-SQL · Python · Excel · Power BI · Looker Studio
+Me interesa entender cómo funcionan los procesos y cómo los datos pueden ayudar a mejorarlos. Mis intereses pasan por la ingeniería industrial, las operaciones, la planificación de proyectos y el análisis de datos.
 
-## Proyectos destacados
+En este espacio comparto proyectos de formación y ejercicios prácticos.
 
-- [Incendios Forestales](https://github.com/macalvarezm/Portfolio/blob/main/Proyectos/Incendios_Forestales.md) · Análisis y visualización en Power BI.
-- [Compañías Unicornio](https://github.com/macalvarezm/Portfolio/blob/main/Proyectos/Companias_Unicornio.md) · Ciencia de datos con Python y Jupyter.
-- [Talento Tech BI](https://github.com/macalvarezm/Portfolio/blob/main/Proyectos/Talento_Tech_BI.md) · Consultoría de datos para un caso de retail.
+### Proyectos
+
+- [Incendios Forestales](https://github.com/macalvarezm/Portfolio/blob/main/Proyectos/Incendios_Forestales.md) · Visualización con Power BI.
+- [Compañías Unicornio](https://github.com/macalvarezm/Portfolio/blob/main/Proyectos/Companias_Unicornio.md) · Ciencia de datos con Python.
+- [Talento Tech BI](https://github.com/macalvarezm/Portfolio/blob/main/Proyectos/Talento_Tech_BI.md) · Business Intelligence.
 - [Pareto Talent](https://github.com/macalvarezm/Portfolio/blob/main/Proyectos/Pareto_Talent.md) · Asistencia ejecutiva y planificación.
 
-[Explorá mi portfolio en GitHub](https://github.com/macalvarezm/Portfolio).
+### Herramientas que uso en mis proyectos
 
-## English summary
+Excel · Power Query · Power BI · SQL · Python · Looker Studio
 
-Industrial Engineering student interested in data analytics and business intelligence. My portfolio includes coursework in data visualization, data science and BI.
+[Ver Portfolio](https://github.com/macalvarezm/Portfolio)
+
+## EN
+
+I enjoy understanding how processes work and how data can help improve them. My interests span industrial engineering, operations, project planning and data analytics.
+
+Here I share coursework and practical projects.
+
+### Projects
+
+- [Forest Fires](https://github.com/macalvarezm/Portfolio/blob/main/Proyectos/Incendios_Forestales.md) · Power BI visualization.
+- [Unicorn Companies](https://github.com/macalvarezm/Portfolio/blob/main/Proyectos/Companias_Unicornio.md) · Data science with Python.
+- [Talento Tech BI](https://github.com/macalvarezm/Portfolio/blob/main/Proyectos/Talento_Tech_BI.md) · Business intelligence.
+- [Pareto Talent](https://github.com/macalvarezm/Portfolio/blob/main/Proyectos/Pareto_Talent.md) · Executive assistance and planning.
+
+### Tools
+
+Excel · Power Query · Power BI · SQL · Python · Looker Studio
+
+[View Portfolio](https://github.com/macalvarezm/Portfolio)
